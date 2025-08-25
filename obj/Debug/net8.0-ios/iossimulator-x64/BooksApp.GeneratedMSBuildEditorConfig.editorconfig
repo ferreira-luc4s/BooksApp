@@ -1,0 +1,127 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-ios
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = BooksApp
+build_property.ProjectDir = C:\BooksApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/BooksApp/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/BooksApp/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/BooksApp/Autorespage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.Autorespage.xaml
+build_metadata.AdditionalFiles.TargetPath = Autorespage.xaml
+build_metadata.AdditionalFiles.RelativePath = Autorespage.xaml
+
+[C:/BooksApp/Cadastrodeusuario.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.Cadastrodeusuario.xaml
+build_metadata.AdditionalFiles.TargetPath = Cadastrodeusuario.xaml
+build_metadata.AdditionalFiles.RelativePath = Cadastrodeusuario.xaml
+
+[C:/BooksApp/editarautor.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.editarautor.xaml
+build_metadata.AdditionalFiles.TargetPath = editarautor.xaml
+build_metadata.AdditionalFiles.RelativePath = editarautor.xaml
+
+[C:/BooksApp/editareditora.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.editareditora.xaml
+build_metadata.AdditionalFiles.TargetPath = editareditora.xaml
+build_metadata.AdditionalFiles.RelativePath = editareditora.xaml
+
+[C:/BooksApp/editarlivros.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.editarlivros.xaml
+build_metadata.AdditionalFiles.TargetPath = editarlivros.xaml
+build_metadata.AdditionalFiles.RelativePath = editarlivros.xaml
+
+[C:/BooksApp/editoraspage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.editoraspage.xaml
+build_metadata.AdditionalFiles.TargetPath = editoraspage.xaml
+build_metadata.AdditionalFiles.RelativePath = editoraspage.xaml
+
+[C:/BooksApp/Inserirautores.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.Inserirautores.xaml
+build_metadata.AdditionalFiles.TargetPath = Inserirautores.xaml
+build_metadata.AdditionalFiles.RelativePath = Inserirautores.xaml
+
+[C:/BooksApp/inserireditora.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.inserireditora.xaml
+build_metadata.AdditionalFiles.TargetPath = inserireditora.xaml
+build_metadata.AdditionalFiles.RelativePath = inserireditora.xaml
+
+[C:/BooksApp/inserirlivros.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.inserirlivros.xaml
+build_metadata.AdditionalFiles.TargetPath = inserirlivros.xaml
+build_metadata.AdditionalFiles.RelativePath = inserirlivros.xaml
+
+[C:/BooksApp/InserirUsuario.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.InserirUsuario.xaml
+build_metadata.AdditionalFiles.TargetPath = InserirUsuario.xaml
+build_metadata.AdditionalFiles.RelativePath = InserirUsuario.xaml
+
+[C:/BooksApp/Livrospage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.Livrospage.xaml
+build_metadata.AdditionalFiles.TargetPath = Livrospage.xaml
+build_metadata.AdditionalFiles.RelativePath = Livrospage.xaml
+
+[C:/BooksApp/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/BooksApp/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/BooksApp/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/BooksApp/Sobre.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.Sobre.xaml
+build_metadata.AdditionalFiles.TargetPath = Sobre.xaml
+build_metadata.AdditionalFiles.RelativePath = Sobre.xaml
+
+[C:/BooksApp/Usuariopage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BooksApp.Usuariopage.xaml
+build_metadata.AdditionalFiles.TargetPath = Usuariopage.xaml
+build_metadata.AdditionalFiles.RelativePath = Usuariopage.xaml

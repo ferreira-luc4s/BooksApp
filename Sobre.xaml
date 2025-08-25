@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BooksApp.Sobre"
+             Title="Sobre">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="20">
+
+            <Label 
+            Text="The Books App"
+            FontSize="Title"
+            FontAttributes="Bold"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+            <Label 
+            Text="O nosso aplicativo foi desenvolvido para facilitar a organização e o gerenciamento de livros. Com uma interface simples e intuitiva, ele oferece as principais funcionalidades que todo amante de livros precisa: inserir, editar, excluir e pesquisar"
+            FontSize="20"
+            VerticalOptions="Start" 
+            HorizontalOptions="Start" />
+
+            <Label 
+            Text="Com esse app, sua biblioteca pessoal estará sempre organizada e acessível. Ideal para quem ama livros e deseja manter tudo em ordem, sem complicação."
+            FontSize="20"
+            VerticalOptions="Start" 
+            HorizontalOptions="Start" />
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+    
+</ContentPage>

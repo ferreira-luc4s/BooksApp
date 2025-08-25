@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="BooksApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BooksApp"
+    Shell.FlyoutBehavior="Flyout"
+    Shell.TabBarIsVisible="True"
+    Title="BooksApp">
+    
+    <Shell.FlyoutHeader>
+        <VerticalStackLayout>
+
+            <Label Text="The Books"
+                   FontSize="30"
+                  TextColor="Black"
+                  HeightRequest="40"
+                  HorizontalTextAlignment="Center"/>
+
+            <Image Source="imagem2.png"
+                  WidthRequest="320"
+                  HeightRequest="180"/>
+        </VerticalStackLayout>
+    </Shell.FlyoutHeader>
+
+    <Shell.FlyoutFooter>
+
+        <Label Text="Copyright @Lucas Ferreira"
+              FontSize="15"
+              TextColor="Black"
+              VerticalTextAlignment="Center"
+              HorizontalTextAlignment="Center"/>
+
+    </Shell.FlyoutFooter>
+
+    <FlyoutItem FlyoutDisplayOptions="AsMultipleItems">
+
+        <ShellContent
+           Title="Inicio"
+           ContentTemplate="{DataTemplate local:MainPage}"
+           Route="MainPage" 
+           Icon="imagem3.png"/>
+
+        <ShellContent
+           Title="Cadastro de usuário (Add na P1)"
+           ContentTemplate="{DataTemplate local:Cadastrousuario}"
+           Route="Cadastrousuario" 
+           Icon="user.png"/>
+
+        <ShellContent
+           Title="Usuário"
+           ContentTemplate="{DataTemplate local:UsuariosPage}"
+           Route="UsuariosPage" 
+           Icon="user.png"/>
+
+        <ShellContent
+           Title="Editoras"
+           ContentTemplate="{DataTemplate local:editoraspage}"
+           Route="editoraspage" 
+           Icon="imagem4.png"/>
+
+        <ShellContent
+           Title="Autores"
+           ContentTemplate="{DataTemplate local:autorespage}"
+           Route="Autorespage" 
+           Icon="autoricon.png"/>
+
+        <ShellContent
+           Title="Livros"
+           ContentTemplate="{DataTemplate local:Livrospage}"
+           Route="Livrospage" 
+           Icon="livrosicon.png"/>
+
+        <ShellContent
+           Title="Sobre"
+           ContentTemplate="{DataTemplate local:Sobre}"
+           Route="Sobre"
+           Icon="sobreicon.png"/>
+    </FlyoutItem>
+
+    <TabBar>
+        <Tab Title="inicio"
+             Icon="imagem3.png"/>
+        <ShellContent
+                ContentTemplate="{DataTemplate local:MainPage}"
+                Route="Mainpage"/>
+
+        <Tab Title="Cadastro de usuário (Add na P1)"
+             Icon="user.png"/>
+        <ShellContent
+                ContentTemplate="{DataTemplate local:Cadastrousuario}"
+                Route="Cadastrousuario"/>
+
+        <Tab Title="Usuário"
+             Icon="user.png"/>
+        <ShellContent
+                ContentTemplate="{DataTemplate local:UsuariosPage}"
+                Route="UsuariosPage"/>
+
+        <Tab Title="Editoras"
+             Icon="imagem1.png"/>
+        <ShellContent
+                ContentTemplate="{DataTemplate local:editoraspage}"
+                Route="editoraspage"/>
+
+        <Tab Title="Autores"
+             Icon="imagem1.png"/>
+        <ShellContent
+                ContentTemplate="{DataTemplate local:autorespage}"
+                Route="Autorespage"/>
+
+        <Tab Title="Livros"
+             Icon="imagem1.png"/>
+        <ShellContent
+                ContentTemplate="{DataTemplate local:Livrospage}"
+                Route="Livrospage"/>
+    </TabBar>
+
+
+
+</Shell>

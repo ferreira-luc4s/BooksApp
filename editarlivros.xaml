@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BooksApp.EditarLivros"
+             Title="Livro > Editar">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Editar Livro"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Nome" FontSize="20" HorizontalTextAlignment="Center"/>
+            <Entry x:Name="etrNomelivro" Placeholder="Nome do Livro" />
+
+            <Label Text="Ano de publicação" FontSize="20" HorizontalTextAlignment="Center"/>
+            <Entry x:Name="etranodepublicacao" Placeholder="Ano de Publicação" Keyboard="Numeric" />
+
+            <Label Text="ISBN" FontSize="20" HorizontalTextAlignment="Center"/>
+            <Entry x:Name="etrISBN" Placeholder="ISBN" />
+
+            <Label Text="Autor" FontSize="20" HorizontalTextAlignment="Center"/>
+            <Picker x:Name="autorPicker" ItemDisplayBinding="{Binding AutNome}" />
+
+            <Label Text="Editora" FontSize="20" HorizontalTextAlignment="Center"/>
+            <Picker x:Name="editoraPicker" ItemDisplayBinding="{Binding Nome}" />
+
+            <Label Text="Observações" FontSize="20" HorizontalTextAlignment="Center"/>
+            <Editor x:Name="etrobservacoeslivro" Placeholder="Observações" />
+
+            <Button Text="Salvar" BackgroundColor="DarkGreen" TextColor="White" Clicked="OnSalvarClicked" />
+            <Button Text="Voltar" BackgroundColor="Black" TextColor="White" Clicked="Onclickedvoltarlivro" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,56 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BooksApp.InserirAutores"
+             Title="Novo Autor">
+
+    <ScrollView>
+        <VerticalStackLayout
+        Padding="20"
+        Spacing="20">
+
+            <Label 
+                Text="Nome"
+                FontSize="20"
+                VerticalTextAlignment="Center"
+                HorizontalTextAlignment="Center"/>
+
+            <Entry
+                x:Name="etrNomeautor"
+                Placeholder="Digite o nome da editora que deseja cadastrar"
+                PlaceholderColor="Black"/>
+
+            <Label 
+                Text="Pseudonimo"
+                FontSize="20"
+                VerticalTextAlignment="Center"
+                HorizontalTextAlignment="Center"/>
+
+            <Entry
+                x:Name="etrPseudonimoautor"
+                Placeholder="Digite a sigla referente a editora acima"
+                PlaceholderColor="Black"/>
+
+            <Label 
+                Text="Observções"
+                FontSize="20"
+                VerticalTextAlignment="Center"
+                HorizontalTextAlignment="Center"/>
+
+            <Entry
+                x:Name="etrobservacoesautor"
+                Placeholder="Observações (Opcional)"
+                PlaceholderColor="Black"/>
+
+            <Button Text="Salvar"
+                    BackgroundColor="DarkGreen"
+                    TextColor="White"
+                    Clicked="OnSalvarClicked" />
+
+            <Button Text="Voltar"
+                    BackgroundColor="Black"
+                    TextColor="White"
+                    Clicked="OnVoltarClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

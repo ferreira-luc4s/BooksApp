@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BooksApp.Livrospage"
+             Title="Livros">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Livros" FontAttributes="Bold" FontSize="30" HorizontalTextAlignment="Center"/>
+            <Image Source="livrosicon.png" HeightRequest="200"/>
+
+            <Button x:Name="btrinserirlivros" Text="Inserir novo livro"
+                    Clicked="Onclickedinserirlivro"
+                    BackgroundColor="Black"
+                    TextColor="White"/>
+
+            <SearchBar x:Name="searchBar"
+                       Placeholder="Pesquisar livros..."
+                       TextChanged="OnSearchBarTextChanged"
+                       FontSize="16"
+                       Margin="0,10,0,0"/>
+
+            <CollectionView x:Name="livrosCollectionView"
+                            ItemsLayout="VerticalList"
+                            Margin="0"
+                            HeightRequest="1500">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame BorderColor="Gray"
+                               CornerRadius="10"
+                               Padding="10"
+                               Margin="5"
+                               HasShadow="True">
+                            <VerticalStackLayout>
+                                <Label Text="{Binding LivNome, StringFormat='Livro: {0}'}"
+                                       FontAttributes="Bold"
+                                       FontSize="18"/>
+                                <Label Text="{Binding LivAnoPublicacao, StringFormat='Ano de publicação: {0}'}"
+                                       FontAttributes="Bold"
+                                       FontSize="18"/>
+                                <Label Text="{Binding LivISBN, StringFormat='ISBN: {0}'}"
+                                       FontAttributes="Bold"
+                                       FontSize="18"/>
+                                <Label Text="{Binding NomeAutor, StringFormat='Autor: {0}'}"
+                                       FontAttributes="Bold"
+                                       FontSize="18"/>
+                                <Label Text="{Binding NomeEditora, StringFormat='Editora: {0}'}"
+                                       FontAttributes="Bold"
+                                       FontSize="18"/>
+                                <Label Text="{Binding LivObservacoes, StringFormat='OBS: {0}'}"
+                                       FontAttributes="Bold"
+                                       FontSize="18"/>
+
+                                <HorizontalStackLayout Spacing="10">
+                                    <Button Text="Editar"
+                                            Clicked="OnEditarClicked"
+                                            BackgroundColor="DarkOrange"
+                                            TextColor="White"/>
+                                    <Button Text="Excluir"
+                                            Clicked="OnExcluirClicked"
+                                            BackgroundColor="DarkRed"
+                                            TextColor="White"/>
+                                </HorizontalStackLayout>
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

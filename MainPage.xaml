@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BooksApp.MainPage"
+             Title="Inicio">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="25">
+
+            <Label
+                Text="Bem vindo ao The Books app,"
+                FontAttributes="Bold"
+                FontSize="30"
+                HorizontalTextAlignment="Center"/>
+
+            <Image
+                Source="imagem5.png"
+                HeightRequest="350"/>
+
+            <Label
+                Text="o melhor aplicativo sobre livros."
+                FontAttributes="Bold"
+                FontSize="30"
+                HorizontalTextAlignment="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

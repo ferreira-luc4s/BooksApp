@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BooksApp.Cadastrousuario"
+             Title="Cadastro de usuário">
+
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="20">
+
+            <Label 
+                Text="CPF"
+                FontSize="20"
+                VerticalTextAlignment="Center"
+                HorizontalTextAlignment="Center"/>
+
+            <Entry
+                x:Name="etrCPF"
+                Keyboard="Numeric"                
+                Placeholder="Digite seu CPF"
+                PlaceholderColor="Black"/>
+
+            <Label 
+                Text="Nome"
+                FontSize="20"
+                VerticalTextAlignment="Center"
+                HorizontalTextAlignment="Center"/>
+
+            <Entry
+                x:Name="etrNome"
+                Placeholder="Digite seu nome"
+                PlaceholderColor="Black"/>
+
+            <Label 
+                Text="Data de nascimento"
+                FontSize="20"
+                VerticalTextAlignment="Center"
+                HorizontalTextAlignment="Center"/>
+
+            <Entry
+                x:Name="etrdatadenascimento"
+                Keyboard="Numeric"
+                Placeholder="Digite sua data de nasimento"
+                PlaceholderColor="Black"/>
+
+            <Label 
+                Text="E-mail"
+                FontSize="20"
+                VerticalTextAlignment="Center"
+                HorizontalTextAlignment="Center"/>
+
+            <Entry
+                x:Name="etremail"
+                Placeholder="Digite seu e-mail"
+                PlaceholderColor="Black"/>
+
+            <Label 
+                Text="Telefone"
+                FontSize="20"
+                VerticalTextAlignment="Center"
+                HorizontalTextAlignment="Center"/>
+
+            <Entry
+                x:Name="etrtelefone"
+                Keyboard="Numeric"
+                Placeholder="Digite seu telefone"
+                PlaceholderColor="Black"/>
+
+            <Button
+               x:Name="btncadastrar"
+               Text="Cadastrar"
+               BackgroundColor="Black"/>
+
+            <Button
+               x:Name="btnvoltarcadastro"
+               Text="Voltar"
+               Clicked="Onclickedvoltarcadastro"
+               BackgroundColor="Black"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

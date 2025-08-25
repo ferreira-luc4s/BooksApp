@@ -1,0 +1,53 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BooksApp.autorespage"
+             Title="Autores">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+
+            <Label Text="Autores" 
+                   FontSize="30" 
+                   FontAttributes="Bold" 
+                   HorizontalTextAlignment="Center"/>
+            <Image
+                Source="autoricon.png"
+                HeightRequest="250"/>
+
+            <Button Text="Inserir novo autor" 
+                    Clicked="OnInserirAutorClicked" 
+                    BackgroundColor="Black" 
+                    TextColor="White"/>
+
+            <SearchBar x:Name="searchBar" 
+                       Placeholder="Pesquisar autor..." 
+                       TextChanged="OnSearchBarTextChanged"
+                       FontSize="16"
+                       Margin="0,10,0,0"/>
+
+            <CollectionView x:Name="autoresCollectionView" 
+                            ItemsLayout="VerticalList"
+                            Margin="0"
+                            HeightRequest="1500">
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame BorderColor="Gray" CornerRadius="10" Padding="10" Margin="5">
+                            <VerticalStackLayout>
+                                <Label Text="{Binding AutNome, StringFormat='Autor(a): {0}'}" FontAttributes="Bold" FontSize="18"/>
+                                <Label Text="{Binding AutPseudonimo, StringFormat='Pseudonimo: {0}'}" FontAttributes="Bold" FontSize="18"/>
+                                <Label Text="{Binding AutObservacoes, StringFormat='OBS: {0}'}" FontAttributes="Bold" FontSize="18"/>
+
+                                <HorizontalStackLayout Spacing="10">
+                                    <Button Text="Editar" Clicked="OnEditarClicked" BackgroundColor="DarkOrange" TextColor="White"/>
+                                    <Button Text="Excluir" Clicked="OnExcluirClicked" BackgroundColor="DarkRed" TextColor="White"/>
+                                </HorizontalStackLayout>
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
